@@ -215,7 +215,7 @@ int contarTerminos(Termino *cabeza)
 int gradoPolinomio(Termino *cabeza)
 {
     if (cabeza == nullptr)
-        return -1; // polinomio vacío
+        return -1;
     return cabeza->exponente;
 }
 
